@@ -1,0 +1,75 @@
+i18NStr = {
+    --common
+    COMMON_NAME_YES = "是",
+    COMMON_NAME_NO = "否",
+    LOGIN_QUIT_TIPS = "每天都有免费的奖励可以领取，记得回来哟！",
+    USE_SKILL_IN_MACHINE_STORM = "机械风暴中不可使用",
+    USE_SKILL_IN_SMALL_GAME = "正在小游戏中",
+    -- promptView
+    PROMPT_VIEW_CONFIRM = "确定",
+    PROMPT_VIEW_CANCEL = "取消",
+    --loginview
+    LOGIN_AGREEMENT_SELECTED = "请勾选同意下方的服务协议，即可进入游戏哦",
+    --shopview
+    SHOP_VIP_EXCHANGE_LIMIT = "您的Vip等级不足，需要Vip%s才可开启此商城",
+    SHOP_ITEM_NOT_FOR_SALE_TIP = "商品未开售，敬请期待",
+    SHOP_COST_RMB_NAME = "元",
+    SHOP_SELL_OUT = "已售罄",
+    SHOP_ITEM_NOT_FOR_SALE = "暂不可售",
+    SHOP_GOLD_NOT_ENOUGH_TIP = "钻石不足，是否到金币商城购买",
+    SHOP_DIAMOND_NOT_ENOUGH_TIP = "钻石不足，是否到金币商城购买",
+    SHOP_LOTTERY_NOT_ENOUGH_TIP = "兑换券不足，是否前往获取",
+    SHOP_ASK_BUY = "是否购买【%s】",
+    SHOP_BUY_SUCCESS = "购买成功",
+    SHOP_BUY_NUM_LIMIT_TIP = "数量已经达到上限",
+    SHOP_BUY_ORDER_ERROR = "请求支付失败",
+    --setview
+    SETTING_CHANGE_ACCOUNT = "切换账号",
+    SETTING_QUIT_ROOM = "退出房间",
+    SETTING_RETURN_HALL = "返回大厅",
+    SETTING_RETURN_LOGIN_TIP = "返回到登录界面",
+    SETTING_PLAY_MORE_TIP = "再多玩一会吗?",
+    --pay
+    PAY_PRAMS_ERROR = "支付环境异常",
+    PAY_ORDER_ERROR = "订单异常",
+    PAY_PLATFORM_WECHAT_DISABLE = "微信支付维护中，请选择支付宝支付",
+    PAY_PLATFORM_ALI_DISABLE = "支付宝支付维护中，请选择微信支付",
+    PAY_PALTFORM_JIDONG_DISABLE = "京东支付维护中，请选择其他支付",
+    PAY_QRCODE_USE_TIPS = "请使用%s扫描二维码以完成支付",
+    PAY_PLATFORM_WECHAT_NAME = "微信",
+    PAY_PLATFORM_ALI_NAME = "支付宝",
+    --背包 bagview
+    BAG_VIEW_USE_PROOF_SUCCEED = "使用成功，详情请查看邮件",
+    BAG_ITEM_LIMIT_TIME_1 = "限时",
+    BAG_ITEM_LIMIT_TIME_2 = "%s日",
+    BAG_ITEM_LIMIT_TIME_3 = "%s时",
+    BAG_ITEM_LIMIT_TIME_4 = "1时",
+    BAG_DETAIL_LIMIT_TIME_1 = "剩余%s日",
+    BAG_DETAIL_LIMIT_TIME_2 = "剩余%s时",
+    BAG_DETAIL_LIMIT_TIME_3 = "不足1小时",
+    BAG_CAN_NOT_EQUIP_IN_DOUBLE = "狂暴结束可换炮台",
+    BAG_NOT_BIND = "无",
+    BAG_BIND = "绑定",
+    --rank
+    RANK_UN_NAME = "未命名",
+    --redpacket
+    REDPACKET_EXCHANGE_SUCCESS = "兑换成功,请前往邮件查收",
+    REDPACKET_EXCHANGE_TIME_LIMIT = "您已经兑换过了！",
+    --bindphone
+    BINDPHONE_SUCCESS = "认证成功",
+    BINDPHONE_VERIFY_SUCCESS = "验证成功",
+    BINDPHONE_SUCCESS_AWARD = "手机绑定成功，绑定大礼包已经发放到您的邮箱，请注意查收！",
+    BINDPHONE_PHONE_NUMBER_NOT_NULL = "手机号不能为空",
+    BINDPHONE_PHONE_NUMBER_PATTERN_ERROR = "手机号码格式不对",
+    BINDPHONE_CODE_NOT_NULL = "验证码不能为空",
+    -- 大厅
+    HALL_FUNC_NO_OPEN = "功能暂未开放，敬请期待",
+    -- VIP
+    VIP_NEXT_LV_COST = "%s",
+    VIP_PVLG_TITLE = "%s",
+    VIP_GIFT_TITLE = "%s",
+    VIP_LOTTERY_TITLE = "%s",
+    VIP_LOTTERY_TAKE_TIPS = "随机抽取<color=#ffffff>%s</color>种奖励",
+    VIP_LOTTERY_LV_LESS = "等级尚未达到",
+    VIP_LOTTERY_LV_GREATER = "请前往VIP%d页面抽奖",
+}

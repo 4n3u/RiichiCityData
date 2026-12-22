@@ -1,0 +1,3 @@
+ECtrlType = {
+    Scene = "Controllers/SceneController",
+}
