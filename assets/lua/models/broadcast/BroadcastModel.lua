@@ -542,6 +542,7 @@ end
 
 
 local cashPurchaseTokens = {
+    ["com.riichicity.happywoods_31021"] = EnumDefine.AdjustEventToken.Starter_Pack,
     ["com.riichicity.happywoods_3300101"] = EnumDefine.AdjustEventToken.MonthlyPass,
     ["com.riichicity.happywoods_3300102"] = EnumDefine.AdjustEventToken.MonthlyPass,
     ["com.riichicity.happywoods_3300103"] = EnumDefine.AdjustEventToken.MonthlyPass,
@@ -582,6 +583,8 @@ function S2C.cmd_pay_success(proto_data)
         local token = cashPurchaseTokens[product_id]
         if token then
             CommonHelper.AdjustTrackEvent(token)
+        elseif payModel:GetItemIdBySku(product_id) == EnumDefine.VirtualItemID.OutfitTokens then
+            CommonHelper.AdjustTrackEvent(EnumDefine.AdjustEventToken.buy_OutfitTokens)
         end
     end
 end

@@ -257,7 +257,7 @@ function M:InitPopupWindows()
     self:CheckPPSign(is_first_times_login)
 
     --LR sign
-   -- self:CheckLRSign(is_first_times_login)
+   self:CheckLRSign(is_first_times_login)
 
     --KJ Sign
     self:CheckKJSign(is_first_times_login)

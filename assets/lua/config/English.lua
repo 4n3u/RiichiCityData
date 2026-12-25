@@ -14907,6 +14907,18 @@ and have been a resident since then!]],
     ANNUAL5_REGISTER_3 = [[我们和队长已经认识<color=#48a9ff>%s个月</color>啦~]],
     ANNUAL5_REGISTER_4 = [[我们和队长已经认识<color=#48a9ff>%s天</color>啦~]],
     ANNUAL5_REGISTER_5 = [[我们和队长已经认识<color=#48a9ff>%s年</color>啦~]],
+    ANNUAL5_RANK_BEST_1 = [[队长大人在<color=#48a9ff>%s场</color>战斗后，
+于<color=#48a9ff>{0}</color>达到了%s最高段位：]],
+    ANNUAL5_RANK_BEST_2 = [[您从<color=#48a9ff>%s</color>升到<color=#48a9ff>%s</color>仅用<color=#48a9ff>%s场</color>，
+超过了<color=#48a9ff>%.2f%%</color>的人]],
+    ANNUAL5_RANK_BEST_3 = [[队长于<color=#48a9ff>{1}</color>即已踏入{0}巅峰之境。
+大路走尽还有数不尽的小路，只要不停走就有数不尽的风光~]],
+    ANNUAL5_RANK_BEST_4 = [[队长的{0}历史最高段位<color=#48a9ff>{1}</color>诞生于{2}，
+高光时刻已过？不存在的，期待队长明年上大分！]],
+    ANNUAL5_RANK_BEST_5 = [[队长的{0}历史最高段位<color=#48a9ff>{1}</color>诞生于{2}，
+Dora将升段的期望寄予未来，祝队长明年好运~]],
+    ANNUAL5_RANK_BEST_6 = [[Oops, you skipped this mode last year.
+Why not give it a shot in the new year?]],
     ANNUAL5_RANK_RIICHI_1 = [[队长的年度段位战突出事迹大曝光！]],
     ANNUAL5_RANK_RIICHI_2 = [[队长的年度立直麻将段位战突出事迹大曝光！]],
     ANNUAL5_RANK_RIICHI_3 = [[拿到<color=#ffef69>%s次</color>1位！]],
@@ -15018,6 +15030,9 @@ Dora先为队长留个高光席位！]],
     ANNUAL5_TOP_16_1 = [[队长最常胡的台型TOP10排名出炉！]],
     ANNUAL5_TOP_16_2 = [[空缺中]],
     ANNUAL5_TOP_16_3 = [[%s次]],
+    ANNUAL_KEYWORDS_NAME_52 = [[一番街5年荣誉队长]],
+    ANNUAL_KEYWORDS_DES_52 = [[五年同行，愿与你共赴下一程山海]],
+    ANNUAL5_DRAW_3 = [[截止至2月1日，麾下已有<color=#FF9000>%s</color>名队员！]],
     --活动多语言
     Club_Name = [[Club]],
     Club_lock_Tips = [[Please reach D3 Dan in any mode to unlock]],
@@ -15245,7 +15260,17 @@ Galaxy Table: +20%
 
 3. Clubs will be ranked by their total Season Points on the Season Club Rankings.
 
-4. When a season ends, clubs will receive rewards based on their total Season Points and final rankings.]],
+4. When a season ends, clubs will receive rewards based on their total Season Points and final rankings.
+
+5. During a Season, players found to have obtained Season Points through cheating or other rule violations will face penalties depending on the severity of the violation. These penalties may include, but are not limited to:
+
+▲ The offending player's account may be suspended. The suspension duration will be determined in accordance with the game's violation penalty rules.
+
+▲ The offending player's Season Points for the current Season will be reset to zero, and they will no longer be eligible to earn additional Season Points or claim Season Rewards for the remainder of the season. If their points have already been included in their club's total, the next eligible members in the club's rankings will move up accordingly, and the club's total Season Points and global ranking will be recalculated.
+
+▲ The offending player's club will receive one additional free removal opportunity, which can be used to remove the offending player from the club.
+
+▲ Other members of the offending player's club will not be affected. Their individual Season Points and reward eligibility will remain unchanged. Members who meet the reward requirements will receive the corresponding rewards based on the club's recalculated total Season Points and ranking.]],
     Club_Rule_Label_3_3 = [[Season Lock Restrictions]],
     Club_Rule_Text_3_3 = [[1. Players who are not in a club can join one at any time.
 2. Players currently in a club cannot leave voluntarily.
@@ -16321,6 +16346,7 @@ Started from scratch, this team is now on a journey of growth. As Captain, you'l
     DRAW_LIMIT_TIP_9 = [[3.5th Anniv. Excl.]],
     DRAW_LIMIT_TIP_10 = [[4th Anniv. Excl.]],
     DRAW_LIMIT_TIP_11 = [[4.5th Anniv. Excl.]],
+    DRAW_LIMIT_TIP_12 = [[5th Anniv. Excl.]],
     DRAW_POOL_1 = [[Scarlet Twins]],
     DRAW_POOL_2 = [[Permanent]],
     DRAW_POOL_3 = [[Tiger Queen]],
@@ -16424,6 +16450,9 @@ Started from scratch, this team is now on a journey of growth. As Captain, you'l
     DRAW_POOL_101 = [[League Stars XXXVI]],
     DRAW_POOL_102 = [[League Stars XXXVII]],
     DRAW_POOL_103 = [[League Stars XXXVIII]],
+    DRAW_POOL_104 = [[League Stars XXXIX]],
+    DRAW_POOL_105 = [[League Stars XL]],
+    DRAW_POOL_106 = [[Toki's Spacetime]],
     DRAW_NEW_TIT = [[Gacha]],
     DRAW_LIMIT_TAG = [[Limited]],
     DRAW_NEW_PRO = [[[Probability]
@@ -16558,6 +16587,9 @@ Started from scratch, this team is now on a journey of growth. As Captain, you'l
     DRAW_NEW_POOL_101_CONTENT_TITLE = [[League Stars XXXVI Overview]],
     DRAW_NEW_POOL_102_CONTENT_TITLE = [[League Stars XXXVII Overview]],
     DRAW_NEW_POOL_103_CONTENT_TITLE = [[League Stars XXXVIII Overview]],
+    DRAW_NEW_POOL_104_CONTENT_TITLE = [[League Stars XXXIX Overview]],
+    DRAW_NEW_POOL_105_CONTENT_TITLE = [[League Stars XLOverview]],
+    DRAW_NEW_POOL_106_CONTENT_TITLE = [[Toki's Spacetime Overview]],
     DRAW_NEW_CONTENT_DES_TITLE = [[Description]],
     DRAW_NEW_CONTENT_DES_1 = [[1. Each drawing will grant you one]],
     DRAW_NEW_CONTENT_DES_1_2 = [[<color=#FF994E>(Gacha Stamp)</color>, and a chance to obtain characters,]],
@@ -16603,6 +16635,10 @@ Started from scratch, this team is now on a journey of growth. As Captain, you'l
     DRAW_NEW_HaraMichiyuki = [[Manuscript Exclusive]],
     SPECIAL_SKIN_BUY_TIP_1001202 = [[*This outfit offers Day mode only]],
     DRAW_GACHA_STAMP_TIP = [[Use %s Gacha Stamps to exchange for rate-up characters!]],
+    DRAW_TOKI_SWITCH_1 = [[魔法少女]],
+    DRAW_TOKI_SWITCH_2 = [[日常]],
+    DRAW_TOKI_TASKSKIN = [[时之魔法少女]],
+    DRAW_TOKI_TASKSKIN_PREVIEW = [[克洛妮娅]],
     --角色
     role_name_10031 = [[Kirigiri Kyoko]],
     role_name_10032 = [[Celeste]],

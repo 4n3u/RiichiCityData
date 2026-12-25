@@ -1050,6 +1050,12 @@ local activity_config = {
         show_notice = true,--公示期显示公示中
         redNodeName = RedEnumDefine.RedName.KJLycorisH5Check,--点击前往挑战/前往揭晓后消失
     },
+    [EnumDefine.ActivityType.LySign] = {
+        btnName = "LRSignBtn",
+        banner = "",
+        click = "OnClickLRSign",
+        show_countdown_time = true,
+    },
 }
 
 --配置存在这里
@@ -2243,6 +2249,14 @@ function M:OnClickKJH5Btn()
     UIHelper.ShowView(UIViewDef.Activity, {activityType = EnumDefine.ActivityType.KJLycorisH5})
 end
 
+function M:OnClickLRSign()
+    CommonHelper.GameFlowLog("activity_lr_sign_in_entry_click")
+    local activity_data = self.activityModel:GetAimActivityByType(EnumDefine.ActivityType.LySign)
+    if activity_data then
+        UIHelper.ShowView(UIViewDef.ActivityLRSign,activity_data)
+    end
+end
+
 function M:OnClickGHH5Btn(go,isClickBanner)
     CommonHelper.GameFlowLog("activity_gh_test_icon_click")
     UIHelper.ShowView(UIViewDef.Activity, {activityType = EnumDefine.ActivityType.GHLycorisH5})
@@ -2875,6 +2889,7 @@ function M:OnActivityList(data)
     self:AddActivityTimer(EnumDefine.ActivityType.KJLycorisH5)
     self:AddActivityTimer(EnumDefine.ActivityType.KJSignAct)
     self:AddActivityTimer(EnumDefine.ActivityType.KJ)
+    self:AddActivityTimer(EnumDefine.ActivityType.LySign)
     --self:AddActivityTimer(EnumDefine.ActivityType.ShiningLadderActS5)
 
     local afterSchool_act = activityModel:GetActivityData(EnumDefine.ActivityType.AfterSchool)

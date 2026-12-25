@@ -471,13 +471,17 @@ function M:emailLogin (email, passwd)
     local data = {email = GetEncryptDeviceID(email), passwd = GetEncryptStr(passwd)}
     if Channel.current.ostype ~= const.os_type.ios then
         local guid;
+        local orinGuid;
         if Channel.current.ostype == const.os_type.android then
-            guid = GetEncryptDeviceID(self:GetAdId());
+            orinGuid = self:GetAdId();
         else
-            guid = GetEncryptDeviceID(CommonHelper.GetUniqueDeviceId());
+            orinGuid = CommonHelper.GetUniqueDeviceId();
         end
-
+        guid = GetEncryptDeviceID(orinGuid);
         data.guid = guid
+        if Channel.current.ostype == const.os_type.android or Channel.current.ostype == const.os_type.linux or Channel.current.ostype == const.os_type.mac then
+            data.guidV1 = GetEncryptDeviceID(NativeHelper.GetDeviceId().."_"..orinGuid);
+        end
     end
     data.adjustId = AdjustAdapter.GetAdid()
     HttpUtil.MjGamePost("users/emailLogin ", data, RSP.emailLogin , {email = email, src_passwd = passwd}, true)
@@ -949,12 +953,17 @@ function M:CheckNewAccount(token, login_type, tokenSecret,userId,callBack)
         token = GetEncryptDeviceID(token)
     end
     if Channel.current.ostype ~= const.os_type.ios then
+        local orinGuid;
         if Channel.current.ostype == const.os_type.android then
-            guid = GetEncryptDeviceID(self:GetAdId());
+            orinGuid = self:GetAdId();
         else
-            guid = GetEncryptDeviceID(CommonHelper.GetUniqueDeviceId());
+            orinGuid = CommonHelper.GetUniqueDeviceId();
         end
+        guid = GetEncryptDeviceID(orinGuid);
         send_data.guid = guid
+        if Channel.current.ostype == const.os_type.android or Channel.current.ostype == const.os_type.linux or Channel.current.ostype == const.os_type.mac then
+            send_data.guidV1 = GetEncryptDeviceID(NativeHelper.GetDeviceId().."_"..orinGuid);
+        end
     end
     send_data.tokenValue = token
     send_data.tokenSecret = tokenSecret
@@ -985,12 +994,17 @@ function M:ReqTokenLogin(token, login_type, tokenSecret,userId)
         token = GetEncryptDeviceID(token)
     end
     if Channel.current.ostype ~= const.os_type.ios then
+        local orinGuid;
         if Channel.current.ostype == const.os_type.android then
-            guid = GetEncryptDeviceID(self:GetAdId());
+            orinGuid = self:GetAdId();
         else
-            guid = GetEncryptDeviceID(CommonHelper.GetUniqueDeviceId());
+            orinGuid = CommonHelper.GetUniqueDeviceId();
         end
+        guid = GetEncryptDeviceID(orinGuid);
         send_data.guid = guid
+        if Channel.current.ostype == const.os_type.android or Channel.current.ostype == const.os_type.linux or Channel.current.ostype == const.os_type.mac then
+            send_data.guidV1 = GetEncryptDeviceID(NativeHelper.GetDeviceId().."_"..orinGuid);
+        end
     end
     send_data.tokenValue = token
     send_data.tokenSecret = tokenSecret

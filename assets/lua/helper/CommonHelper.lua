@@ -1669,18 +1669,12 @@ function M.GetUniqueDeviceId()
 end
 
 function M.GetAndroidUniqueDeviceId()
-    local uid = csharp.PlayerPrefs.GetString("tokenID", "");
-    if uid == "" then
-        local tokenId =  AdjustAdapter.GetAdid();
-        if tokenId ~= nil and tokenId ~= "" then
-            return tokenId;
-        else
-            return NativeHelper.GetDeviceId();
-        end
+    local tokenId =  AdjustAdapter.GetAdid();
+    if tokenId ~= nil and tokenId ~= "" then
+        return tokenId;
     else
-        return uid;
+        return NativeHelper.GetDeviceId();
     end
-    return uid
 end
 
 function M.SetUniqueDeviceId(device_id)

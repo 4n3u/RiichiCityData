@@ -220,7 +220,16 @@ end
 function M:LoadRadarData(index,values)
     --与PersonalDataView相同的数据入口。当前XCharts解析器需要两个内层数组，
     --重复同一组顶点以保留完整六维，避免首尾值被当成标量数组解析。
-    csharp.XChartHelper.LoadFromJson(self.elemsBinder.radarChart,index,Json.encode({values,values}))
+    --XCharts 按系统区域解析数字。用无小数点的科学计数法保留动画精度，避免小数点被当作千位分隔符。
+    local scores = {}
+    for idx,value in ipairs(values) do
+        local score = math.max(0,math.min(100,value))
+        --例如 12.345678 先放大为整数 12345678，再用 e-6 表示除以 1000000。
+        local scaledScore = math.floor(score * 1000000 + 0.5)
+        scores[idx] = scaledScore .. "e-6"
+    end
+    local row = "[" .. table.concat(scores,",") .. "]"
+    csharp.XChartHelper.LoadFromJson(self.elemsBinder.radarChart,index,"[" .. row .. "," .. row .. "]")
 end
 
 --保留独立柱图测试/调试入口；正式展示由RefreshData从模型更新。

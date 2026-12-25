@@ -15109,6 +15109,18 @@ Dora期待明年你精采的對戰哦！]],
     ANNUAL5_REGISTER_3 = [[我们和队长已经认识<color=#48a9ff>%s个月</color>啦~]],
     ANNUAL5_REGISTER_4 = [[我们和队长已经认识<color=#48a9ff>%s天</color>啦~]],
     ANNUAL5_REGISTER_5 = [[我们和队长已经认识<color=#48a9ff>%s年</color>啦~]],
+    ANNUAL5_RANK_BEST_1 = [[队长大人在<color=#48a9ff>%s场</color>战斗后，
+于<color=#48a9ff>{0}</color>达到了%s最高段位：]],
+    ANNUAL5_RANK_BEST_2 = [[您从<color=#48a9ff>%s</color>升到<color=#48a9ff>%s</color>仅用<color=#48a9ff>%s场</color>，
+超过了<color=#48a9ff>%.2f%%</color>的人]],
+    ANNUAL5_RANK_BEST_3 = [[队长于<color=#48a9ff>{1}</color>即已踏入{0}巅峰之境。
+大路走尽还有数不尽的小路，只要不停走就有数不尽的风光~]],
+    ANNUAL5_RANK_BEST_4 = [[队长的{0}历史最高段位<color=#48a9ff>{1}</color>诞生于{2}，
+高光时刻已过？不存在的，期待队长明年上大分！]],
+    ANNUAL5_RANK_BEST_5 = [[队长的{0}历史最高段位<color=#48a9ff>{1}</color>诞生于{2}，
+Dora将升段的期望寄予未来，祝队长明年好运~]],
+    ANNUAL5_RANK_BEST_6 = [[哎呀，該玩法還沒有對局記錄呢~
+Dora期待明年你精采的對戰哦！]],
     ANNUAL5_RANK_RIICHI_1 = [[队长的年度段位战突出事迹大曝光！]],
     ANNUAL5_RANK_RIICHI_2 = [[队长的年度立直麻将段位战突出事迹大曝光！]],
     ANNUAL5_RANK_RIICHI_3 = [[拿到<color=#ffef69>%s次</color>1位！]],
@@ -15220,6 +15232,9 @@ Dora先为队长留个高光席位！]],
     ANNUAL5_TOP_16_1 = [[队长最常胡的台型TOP10排名出炉！]],
     ANNUAL5_TOP_16_2 = [[空缺中]],
     ANNUAL5_TOP_16_3 = [[%s次]],
+    ANNUAL_KEYWORDS_NAME_52 = [[一番街5年荣誉队长]],
+    ANNUAL_KEYWORDS_DES_52 = [[五年同行，愿与你共赴下一程山海]],
+    ANNUAL5_DRAW_3 = [[截止至2月1日，麾下已有<color=#FF9000>%s</color>名队员！]],
     --活动多语言
     Club_Name = [[社團]],
     Club_lock_Tips = [[任意段位達到D3後解鎖社團功能]],
@@ -15441,7 +15456,12 @@ Dora先为队长留个高光席位！]],
           社團等級9-10級：N=13
 ※統計人數在賽季開啟時即鎖定，賽季內的社團升級均不影響本季統計；等級提升帶來的加成自下賽季生效
 3、根據每個社團的賽季總積分，進行社團賽季排名
-4、賽季結束後，根據賽季總積分達成情況和賽季排名，對社團和社團內所有玩家發送賽季獎勵]],
+4、賽季結束後，根據賽季總積分達成情況和賽季排名，對社團和社團內所有玩家發送賽季獎勵
+5、賽季期間，對於經核實透過違規手段獲取社團賽季積分的玩家，視情節嚴重程度將採取包括但不限於以下處理措施：
+▲違規玩家帳號將視情節嚴重予以封禁，封禁時長按遊戲違規處理規則執行。
+▲違規玩家的本賽季個人賽季積分將清零，並取消其本賽季後續計分資格及賽季獎勵領取資格。如其積分已計入社團總分，將按團內積分排名依次遞補，並重新計算社團總分及全服排名。
+▲違規玩家所在的社團將額外獲得1次免費請離機會，可用於請離該違規玩家
+▲違規玩家所在的社團，社團其他成員的個人賽季積分及領獎資格不受影響。符合領獎條件的成員，將按重新計算後的社團總分和排名領取相應獎勵。]],
     Club_Rule_Label_3_3 = [[人員變動規則]],
     Club_Rule_Text_3_3 = [[1、未加入社團的玩家，可以自由加入社團
 2、已加入社團的玩家，無法主動退出社團
@@ -16555,6 +16575,7 @@ Dora先为队长留个高光席位！]],
     DRAW_LIMIT_TIP_9 = [[3.5週年限定！]],
     DRAW_LIMIT_TIP_10 = [[4週年限定！]],
     DRAW_LIMIT_TIP_11 = [[4.5週年限定！]],
+    DRAW_LIMIT_TIP_12 = [[5週年限定！]],
     DRAW_POOL_1 = [[緋色雙生]],
     DRAW_POOL_2 = [[常駐名單]],
     DRAW_POOL_3 = [[猛虎薔薇]],
@@ -16658,6 +16679,9 @@ Dora先为队长留个高光席位！]],
     DRAW_POOL_101 = [[聯盟之星XXXVI]],
     DRAW_POOL_102 = [[聯盟之星XXXVII]],
     DRAW_POOL_103 = [[聯盟之星XXXVIII]],
+    DRAW_POOL_104 = [[聯盟之星XXXIX]],
+    DRAW_POOL_105 = [[聯盟之星XL]],
+    DRAW_POOL_106 = [[時的時空]],
     DRAW_NEW_TIT = [[招募]],
     DRAW_LIMIT_TAG = [[限定]],
     DRAW_NEW_PRO = [[【獲得概率】
@@ -16792,6 +16816,9 @@ Dora先为队长留个高光席位！]],
     DRAW_NEW_POOL_101_CONTENT_TITLE = [[「聯盟之星XXXVI」內容一覽]],
     DRAW_NEW_POOL_102_CONTENT_TITLE = [[「聯盟之星XXXVII」內容一覽]],
     DRAW_NEW_POOL_103_CONTENT_TITLE = [[「聯盟之星XXXVIII」內容一覽]],
+    DRAW_NEW_POOL_104_CONTENT_TITLE = [[「聯盟之星XXXIX」內容一覽]],
+    DRAW_NEW_POOL_105_CONTENT_TITLE = [[「聯盟之星XL」內容一覽]],
+    DRAW_NEW_POOL_106_CONTENT_TITLE = [[「時的時空」內容一覽]],
     DRAW_NEW_CONTENT_DES_TITLE = [[招募說明]],
     DRAW_NEW_CONTENT_DES_1 = [[1. 每次招募都可以獲得 1張]],
     DRAW_NEW_CONTENT_DES_1_2 = [[<color=#FF994E>（一番街集章卡）</color>，同時有可能獲得雀士、裝飾品、道具。]],
@@ -16837,6 +16864,10 @@ Dora先为队长留个高光席位！]],
     DRAW_NEW_HaraMichiyuki = [[<雀習手記>限定！]],
     SPECIAL_SKIN_BUY_TIP_1001202 = [[*該造型僅白天形態]],
     DRAW_GACHA_STAMP_TIP = [[隊長也可以消耗%s一番街集章卡，自選本池機率UP的雀士哦~]],
+    DRAW_TOKI_SWITCH_1 = [[魔法少女]],
+    DRAW_TOKI_SWITCH_2 = [[日常]],
+    DRAW_TOKI_TASKSKIN = [[时之魔法少女]],
+    DRAW_TOKI_TASKSKIN_PREVIEW = [[克洛妮娅]],
     --角色
     role_name_10031 = [[霧切響子]],
     role_name_10032 = [[瑟雷絲]],

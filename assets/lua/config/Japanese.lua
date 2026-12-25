@@ -15094,6 +15094,18 @@ P.S:兄の直哉です。気恥ずかしいですが…
     ANNUAL5_REGISTER_3 = [[我们和队长已经认识<color=#48a9ff>%s个月</color>啦~]],
     ANNUAL5_REGISTER_4 = [[我们和队长已经认识<color=#48a9ff>%s天</color>啦~]],
     ANNUAL5_REGISTER_5 = [[我们和队长已经认识<color=#48a9ff>%s年</color>啦~]],
+    ANNUAL5_RANK_BEST_1 = [[队长大人在<color=#48a9ff>%s场</color>战斗后，
+于<color=#48a9ff>{0}</color>达到了%s最高段位：]],
+    ANNUAL5_RANK_BEST_2 = [[您从<color=#48a9ff>%s</color>升到<color=#48a9ff>%s</color>仅用<color=#48a9ff>%s场</color>，
+超过了<color=#48a9ff>%.2f%%</color>的人]],
+    ANNUAL5_RANK_BEST_3 = [[队长于<color=#48a9ff>{1}</color>即已踏入{0}巅峰之境。
+大路走尽还有数不尽的小路，只要不停走就有数不尽的风光~]],
+    ANNUAL5_RANK_BEST_4 = [[队长的{0}历史最高段位<color=#48a9ff>{1}</color>诞生于{2}，
+高光时刻已过？不存在的，期待队长明年上大分！]],
+    ANNUAL5_RANK_BEST_5 = [[队长的{0}历史最高段位<color=#48a9ff>{1}</color>诞生于{2}，
+Dora将升段的期望寄予未来，祝队长明年好运~]],
+    ANNUAL5_RANK_BEST_6 = [[あらら、まだこのルールでの対局記録がないみたいだね。
+来年はキャプテンの活躍を楽しみにしてるよ！]],
     ANNUAL5_RANK_RIICHI_1 = [[队长的年度段位战突出事迹大曝光！]],
     ANNUAL5_RANK_RIICHI_2 = [[队长的年度立直麻将段位战突出事迹大曝光！]],
     ANNUAL5_RANK_RIICHI_3 = [[拿到<color=#ffef69>%s次</color>1位！]],
@@ -15205,6 +15217,9 @@ Dora先为队长留个高光席位！]],
     ANNUAL5_TOP_16_1 = [[队长最常胡的台型TOP10排名出炉！]],
     ANNUAL5_TOP_16_2 = [[空缺中]],
     ANNUAL5_TOP_16_3 = [[%s次]],
+    ANNUAL_KEYWORDS_NAME_52 = [[一番街5年荣誉队长]],
+    ANNUAL_KEYWORDS_DES_52 = [[五年同行，愿与你共赴下一程山海]],
+    ANNUAL5_DRAW_3 = [[截止至2月1日，麾下已有<color=#FF9000>%s</color>名队员！]],
     --活动多语言
     Club_Name = [[クラブ]],
     Club_lock_Tips = [[いずれかの段位がD3に到達すると、クラブ機能が解放されます]],
@@ -15426,7 +15441,12 @@ Dora先为队长留个高光席位！]],
           クラブLv.9～10：N＝13
 ※集計対象人数はシーズン開始時に固定され、シーズン中にクラブレベルが上がっても今シーズンの集計には反映されません。レベルアップによる枠の増加は次シーズンより適用されます。
 3、各クラブのシーズン合計PTに基づき、クラブのシーズンランキングが決定されます。
-4、シーズン終了後、シーズン合計PTの状況とランキングに応じて、クラブ内の全プレイヤーにシーズン報酬が配布されます。]],
+4、シーズン終了後、シーズン合計PTの状況とランキングに応じて、クラブ内の全プレイヤーにシーズン報酬が配布されます。
+5、シーズン期間中、不正な手段でクラブシーズンPTを獲得したことが確認されたプレイヤーに対しては、違反行為の悪質性に応じて、以下の措置を含む対応を行います。
+▲該当プレイヤーのアカウントに対し、違反行為の悪質性に応じて利用停止措置を講じます。利用停止期間は、ゲーム内の違反行為に対する処罰ルールに準じます。
+▲該当プレイヤーの当該シーズンにおける個人シーズンPTを0にリセットし、以降、当該シーズンのPT集計対象から除外するとともに、シーズン報酬の受取資格を取り消します。該当プレイヤーのPTがすでにクラブ合計PTに計上されている場合は、クラブ内のPT順位に従って順次繰り上げを行い、クラブ合計PTおよび全サーバーランキングを再集計します。
+▲該当プレイヤーが所属するクラブには、該当プレイヤーを除名するための無料除名枠を1回分追加で付与します。
+▲該当プレイヤーが所属するクラブの他のメンバーの個人シーズンPTおよび報酬の受取資格には影響ありません。報酬の受取条件を満たしているメンバーは、再集計後のクラブ合計PTおよび順位に応じた報酬を受け取ることができます。]],
     Club_Rule_Label_3_3 = [[メンバー変動ルール]],
     Club_Rule_Text_3_3 = [[1、クラブに所属していないプレイヤーは自由にクラブに加入できます。
 2、クラブに所属しているプレイヤーは自ら脱退することはできません。
@@ -16542,6 +16562,7 @@ Dora先为队长留个高光席位！]],
     DRAW_LIMIT_TIP_9 = [[3.5周年限定！]],
     DRAW_LIMIT_TIP_10 = [[4周年限定！]],
     DRAW_LIMIT_TIP_11 = [[4.5周年限定！]],
+    DRAW_LIMIT_TIP_12 = [[5周年限定！]],
     DRAW_POOL_1 = [[緋色の裏表]],
     DRAW_POOL_2 = [[常設名簿]],
     DRAW_POOL_3 = [[猛虎の薔薇]],
@@ -16645,6 +16666,9 @@ Dora先为队长留个高光席位！]],
     DRAW_POOL_101 = [[リーグスターXXXVI]],
     DRAW_POOL_102 = [[リーグスターXXXVII]],
     DRAW_POOL_103 = [[リーグスターXXXVIII]],
+    DRAW_POOL_104 = [[リーグスターXXXIX]],
+    DRAW_POOL_105 = [[リーグスターXL]],
+    DRAW_POOL_106 = [[トキの時空]],
     DRAW_NEW_TIT = [[募集]],
     DRAW_LIMIT_TAG = [[限定]],
     DRAW_NEW_PRO = [[【獲得確率】
@@ -16779,6 +16803,9 @@ Dora先为队长留个高光席位！]],
     DRAW_NEW_POOL_101_CONTENT_TITLE = [[「リーグスターXXXVI」内容一覧]],
     DRAW_NEW_POOL_102_CONTENT_TITLE = [[「リーグスターXXXVII」内容一覧]],
     DRAW_NEW_POOL_103_CONTENT_TITLE = [[「リーグスターXXXVIII」内容一覧]],
+    DRAW_NEW_POOL_104_CONTENT_TITLE = [[「リーグスターXXXIX」内容一覧]],
+    DRAW_NEW_POOL_105_CONTENT_TITLE = [[「リーグスターXL」内容一覧]],
+    DRAW_NEW_POOL_106_CONTENT_TITLE = [[「トキの時空」内容一覧]],
     DRAW_NEW_CONTENT_DES_TITLE = [[募集説明]],
     DRAW_NEW_CONTENT_DES_1 = [[1、毎回募集をすると]],
     DRAW_NEW_CONTENT_DES_1_2 = [[<color=#FF994E>（一番街スタンプカード）</color>が入手できます。]],
@@ -16826,6 +16853,10 @@ Dora先为队长留个高光席位！]],
     DRAW_NEW_HaraMichiyuki = [[シーズンパス特典！]],
     SPECIAL_SKIN_BUY_TIP_1001202 = [[*この衣装は昼形態のみ]],
     DRAW_GACHA_STAMP_TIP = [[一番街スタンプカードを%s個消費すると、お好きなピックアップ雀士と交換できます]],
+    DRAW_TOKI_SWITCH_1 = [[魔法少女]],
+    DRAW_TOKI_SWITCH_2 = [[日常]],
+    DRAW_TOKI_TASKSKIN = [[时之魔法少女]],
+    DRAW_TOKI_TASKSKIN_PREVIEW = [[克洛妮娅]],
     --角色
     role_name_10031 = [[霧切響子]],
     role_name_10032 = [[セレス]],

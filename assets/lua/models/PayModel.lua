@@ -92,7 +92,9 @@ function M:InitIAP()
     local ids = {}
     local names = {}
     self.transactionid_to_product = {}
+    self.itemIdBySku = {}
     for _, cfg in ipairs(Configuration.product_config) do
+        self.itemIdBySku[cfg.voucher_id] = cfg.item_id
         table.insert(ids, cfg.voucher_id)
         table.insert(names, cfg.voucher_name)
     end
@@ -730,6 +732,10 @@ function M:GetCurrency()
         currency = EnumDefine.PayCurrency.TWD
     end
     return currency
+end
+
+function M:GetItemIdBySku(sku)
+    return self.itemIdBySku and self.itemIdBySku[sku]
 end
 
 ---@return PriceInfoData

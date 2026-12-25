@@ -15009,6 +15009,18 @@ P.S 오빠 나오야 입니다. 조금 부끄럽지만, 언젠가 저도 당신�
     ANNUAL5_REGISTER_3 = [[我们和队长已经认识<color=#48a9ff>%s个月</color>啦~]],
     ANNUAL5_REGISTER_4 = [[我们和队长已经认识<color=#48a9ff>%s天</color>啦~]],
     ANNUAL5_REGISTER_5 = [[我们和队长已经认识<color=#48a9ff>%s年</color>啦~]],
+    ANNUAL5_RANK_BEST_1 = [[队长大人在<color=#48a9ff>%s场</color>战斗后，
+于<color=#48a9ff>{0}</color>达到了%s最高段位：]],
+    ANNUAL5_RANK_BEST_2 = [[您从<color=#48a9ff>%s</color>升到<color=#48a9ff>%s</color>仅用<color=#48a9ff>%s场</color>，
+超过了<color=#48a9ff>%.2f%%</color>的人]],
+    ANNUAL5_RANK_BEST_3 = [[队长于<color=#48a9ff>{1}</color>即已踏入{0}巅峰之境。
+大路走尽还有数不尽的小路，只要不停走就有数不尽的风光~]],
+    ANNUAL5_RANK_BEST_4 = [[队长的{0}历史最高段位<color=#48a9ff>{1}</color>诞生于{2}，
+高光时刻已过？不存在的，期待队长明年上大分！]],
+    ANNUAL5_RANK_BEST_5 = [[队长的{0}历史最高段位<color=#48a9ff>{1}</color>诞生于{2}，
+Dora将升段的期望寄予未来，祝队长明年好运~]],
+    ANNUAL5_RANK_BEST_6 = [[이 모드는 아직 플레이 기록이 없습니다!
+내년에 펼쳐질 캡틴의 멋진 대국, 도라도라가 꼭 지켜볼게요!]],
     ANNUAL5_RANK_RIICHI_1 = [[队长的年度段位战突出事迹大曝光！]],
     ANNUAL5_RANK_RIICHI_2 = [[队长的年度立直麻将段位战突出事迹大曝光！]],
     ANNUAL5_RANK_RIICHI_3 = [[拿到<color=#ffef69>%s次</color>1位！]],
@@ -15120,6 +15132,9 @@ Dora先为队长留个高光席位！]],
     ANNUAL5_TOP_16_1 = [[队长最常胡的台型TOP10排名出炉！]],
     ANNUAL5_TOP_16_2 = [[空缺中]],
     ANNUAL5_TOP_16_3 = [[%s次]],
+    ANNUAL_KEYWORDS_NAME_52 = [[一番街5年荣誉队长]],
+    ANNUAL_KEYWORDS_DES_52 = [[五年同行，愿与你共赴下一程山海]],
+    ANNUAL5_DRAW_3 = [[截止至2月1日，麾下已有<color=#FF9000>%s</color>名队员！]],
     --活动多语言
     Club_Name = [[클럽]],
     Club_lock_Tips = [[임의의 모드에서 D3 등급 달성 시 클럽 기능이 해금됩니다.]],
@@ -15340,7 +15355,12 @@ Dora先为队长留个高光席位！]],
 클럽 레벨 9~10: N=13
 ※ 집계 인원은 시즌 시작 시점에 확정되며, 시즌 도중 클럽 레벨이 상승하더라도 해당 시즌의 집계 인원수는 변경되지 않습니다. 레벨 업에 따른 혜택은 다음 시즌부터 적용됩니다.
 3. 각 클럽의 시즌 총 포인트에 따라 시즌 순위가 결정됩니다.
-4. 시즌 종료 후, 시즌 총 포인트 달성 현황 및 순위에 따라 클럽 및 클럽 내 모든 플레이어에게 시즌 보상이 지급됩니다.]],
+4. 시즌 종료 후, 시즌 총 포인트 달성 현황 및 순위에 따라 클럽 및 클럽 내 모든 플레이어에게 시즌 보상이 지급됩니다.
+5. 클럽 시즌 중 부정한 방법으로 클럽 시즌 포인트를 획득한 사실이 확인된 플레이어에게는 위반 행위의 경중에 따라 다음과 같은 제재가 적용됩니다.
+▲ 규정 위반 플레이어의 계정은 위반 행위의 경중에 따라 이용이 정지되며, 정지 기간은 게임 내 부정행위 처벌 기준에 따라 결정됩니다.
+▲ 규정 위반 플레이어의 이번 시즌 개인 시즌 포인트는 0점으로 초기화되며, 이번 시즌의 잔여 기간 동안 포인트 집계 대상에서 제외되고 시즌 보상 수령 자격도 박탈됩니다. 해당 플레이어의 포인트가 이미 클럽 총점에 반영된 경우, 클럽 내 개인 포인트 랭킹에 따라 차순위 멤버의 포인트를 반영하여 클럽 총점 및 전체 서버 순위를 다시 산정합니다.
+▲ 규정 위반 플레이어가 소속된 클럽에는 해당 플레이어를 추방할 수 있는 무료 추방 기회가 1회 추가로 지급됩니다.
+▲ 규정 위반 플레이어와 같은 클럽에 소속된 다른 멤버의 개인 시즌 포인트 및 보상 수령 자격은 영향을 받지 않습니다. 보상 수령 조건을 충족한 멤버는 재산정된 클럽 총점과 순위에 따라 보상을 수령할 수 있습니다.]],
     Club_Rule_Label_3_3 = [[시즌 중 인원 변동 규칙]],
     Club_Rule_Text_3_3 = [[1. 클럽에 가입하지 않은 플레이어는 자유롭게 클럽에 가입할 수 있습니다.
 2. 시즌 중에는 이미 가입한 클럽에서 자진 탈퇴할 수 없습니다.
@@ -16441,6 +16461,7 @@ Dora先为队长留个高光席位！]],
     DRAW_LIMIT_TIP_9 = [[3.5주년 한정!]],
     DRAW_LIMIT_TIP_10 = [[4주년 한정!]],
     DRAW_LIMIT_TIP_11 = [[4.5주년 한정!]],
+    DRAW_LIMIT_TIP_12 = [[5주년 한정!]],
     DRAW_POOL_1 = [[진홍색 안과 겉]],
     DRAW_POOL_2 = [[상설명부]],
     DRAW_POOL_3 = [[맹호의 장미]],
@@ -16544,6 +16565,9 @@ Dora先为队长留个高光席位！]],
     DRAW_POOL_101 = [[리그 스타 XXXVI]],
     DRAW_POOL_102 = [[리그 스타 XXXVII]],
     DRAW_POOL_103 = [[리그 스타 XXXVIII]],
+    DRAW_POOL_104 = [[리그 스타 XXXIX]],
+    DRAW_POOL_105 = [[리그 스타 XL]],
+    DRAW_POOL_106 = [[토키의 시공간]],
     DRAW_NEW_TIT = [[모집]],
     DRAW_LIMIT_TAG = [[한정]],
     DRAW_NEW_PRO = [[[입수 확률]
@@ -16678,6 +16702,9 @@ Dora先为队长留个高光席位！]],
     DRAW_NEW_POOL_101_CONTENT_TITLE = [[「리그 스타 XXXVI」 확률 정보]],
     DRAW_NEW_POOL_102_CONTENT_TITLE = [[「리그 스타 XXXVII」 확률 정보]],
     DRAW_NEW_POOL_103_CONTENT_TITLE = [[「리그 스타 XXXVIII」 확률 정보]],
+    DRAW_NEW_POOL_104_CONTENT_TITLE = [[「리그 스타 XXXIX」 확률 정보]],
+    DRAW_NEW_POOL_105_CONTENT_TITLE = [[「리그 스타 XL」 확률 정보]],
+    DRAW_NEW_POOL_106_CONTENT_TITLE = [[「토키의 시공간」 확률 정보]],
     DRAW_NEW_CONTENT_DES_TITLE = [[설명]],
     DRAW_NEW_CONTENT_DES_1 = [[1. 모집을 진행할 때마다]],
     DRAW_NEW_CONTENT_DES_1_2 = [[<color=#FF994E>(일번가 스탬프 카드)</color>를 지급해 드립니다.]],
@@ -16725,6 +16752,10 @@ Dora先为队长留个高光席位！]],
     DRAW_NEW_HaraMichiyuki = [[시즌패스 특전!]],
     SPECIAL_SKIN_BUY_TIP_1001202 = [[*해당 의상은 낮의 형태 한정]],
     DRAW_GACHA_STAMP_TIP = [[일번가 스탬프카드를 %s개 소비하면, 선호하는 픽업작사와 교환할 수 있습니다.]],
+    DRAW_TOKI_SWITCH_1 = [[魔法少女]],
+    DRAW_TOKI_SWITCH_2 = [[日常]],
+    DRAW_TOKI_TASKSKIN = [[时之魔法少女]],
+    DRAW_TOKI_TASKSKIN_PREVIEW = [[克洛妮娅]],
     --角色
     role_name_10031 = [[키리기리 쿄코]],
     role_name_10032 = [[셀레스]],
